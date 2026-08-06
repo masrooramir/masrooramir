@@ -8,7 +8,7 @@ My core focus is on creating reproducible, scalable, and production-ready data p
 
 ### 🛠 Tech Stack
 * **Languages:** Python (Primary), SQL, R
-* **ML/Data:** PyTorch, Scikit-Learn, Pandas, NumPy, Pytorch
+* **ML/Data:** PyTorch, Scikit-Learn, Pandas, NumPy
 * **Big Data:** PySpark, Apache Kafka
 * **Deployment/Ops:** FastAPI, Docker, MLflow, Git
 * **Databases:** PostgreSQL, MongoDB
