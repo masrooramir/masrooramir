@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Masroor Amir 👋
 
-<!--
-**masrooramir/masrooramir** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Science Master's Student | ML Engineer | Building Scalable Data Pipelines
 
-Here are some ideas to get you started:
+I am a Data Science Master’s student at the University of Messina with a strong foundation in backend engineering. I bridge the gap between **data-intensive backend systems** and **machine learning model deployment**. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My core focus is on creating reproducible, scalable, and production-ready data pipelines.
+
+### 🛠 Tech Stack
+* **Languages:** Python (Primary), SQL, R
+* **ML/Data:** PyTorch, Scikit-Learn, Pandas, NumPy, Pytorch
+* **Big Data:** PySpark, Apache Kafka
+* **Deployment/Ops:** FastAPI, Docker, MLflow, Git
+* **Databases:** PostgreSQL, MongoDB
+
+### 🚀 Projects
+* [Project Name A]: *Brief description of the problem solved (e.g., Predictive Maintenance with XGBoost)*
+* [Project Name B]: *Brief description (e.g., Real-time data pipeline for sentiment analysis)*
+
+### 📈 Current Focus
+* Researching [Mention Thesis Interest, e.g., Time-Series Forecasting] at the University of Messina.
+* Refining production-level MLOps workflows.
+
+---
+📫 How to reach me: [LinkedIn Profile](https://www.linkedin.com/in/masrooramir/)
